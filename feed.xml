@@ -5,8 +5,16 @@
 <link>https://www.ilgiornale.it/</link>
 <description>Feed RSS personale delle ultime notizie pubblicate da il Giornale</description>
 <language>it-IT</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:49:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:51:03 +0000</lastBuildDate>
 <atom:link href="https://replicant93.github.io/ilgiornale/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Fattoria dei Barbi, in vendita i Brunelli più antichi</title>
+<link>https://www.ilgiornale.it/news/retrogusto/fattoria-dei-barbi-in-vendita-i-brunelli-piu-antichi/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/retrogusto/fattoria-dei-barbi-in-vendita-i-brunelli-piu-antichi/</guid>
+<pubDate>Thu, 24 Dec 2026 05:00:01 +0000</pubDate>
+<description>Retrogusto Fattoria dei Barbi, in vendita i Brunelli più antichi Andrea Cuomo</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/J3DTTVRIOBFXXKI2NV22ZPS6OQ.jpg?focal=311%2C540&amp;auth=0c797d0f88489a3198a354c98c349b8d877b9382e73be3291cd7fdb1efd9dd22&amp;width=800&amp;height=533" medium="image" />
+</item>
 <item>
 <title>Chiedo scusa a Lotito, la farsa Conte-Schlein e Kiev: quindi, oggi…</title>
 <link>https://www.ilgiornale.it/news/quindi-oggi/chiedo-scusa-a-lotito-la-farsa-conte-schlein-e-kiev-quindi-oggi/</link>
@@ -793,14 +801,6 @@
 <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
 <description>Giù la maschera Virologi sul ring: un colpo Bassetto Luigi Mascheroni</description>
 <media:content url="https://www.ilgiornale.it/resizer/v2/5JOMHERHBBKONF6HMDRFLZOFUA.jpg?focal=1647%2C567&amp;auth=a89b0e75dcfce846979e5b67d702e9747c8edc389ae0b0c35a4e1cb950f6ca70&amp;width=800&amp;height=533" medium="image" />
-</item>
-<item>
-<title>Il “peso” della giustizia</title>
-<link>https://www.ilgiornale.it/news/sporco-bianco/il-peso-della-giustizia/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/sporco-bianco/il-peso-della-giustizia/</guid>
-<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-<description>Sporco bianco Il “peso” della giustizia Andrea Indini</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/D3SAAAYND5IH5C24RAK5W2WQYA.jpg?smart=true&amp;auth=0f2097665cdcf99cf28901e7ec1993ed0d95e008b871fb135c7a76a32479281e&amp;width=800&amp;height=533" medium="image" />
 </item>
 </channel>
 </rss>
