@@ -5,8 +5,24 @@
 <link>https://www.ilgiornale.it/</link>
 <description>Feed RSS personale delle ultime notizie pubblicate da il Giornale</description>
 <language>it-IT</language>
-<lastBuildDate>Sat, 26 Dec 2026 20:43:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:10:01 +0000</lastBuildDate>
 <atom:link href="https://replicant93.github.io/ilgiornale/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Simone Inzaghi operato d’urgenza. La moglie: “Appendicite, tra quattro giorni tornerà in Arabia”</title>
+<link>https://www.ilgiornale.it/news/calcio/simone-inzaghi-operato-durgenza-la-moglie-appendicite-tra-quattro-giorni-tornera-in-arabia/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/calcio/simone-inzaghi-operato-durgenza-la-moglie-appendicite-tra-quattro-giorni-tornera-in-arabia/</guid>
+<pubDate>Sat, 26 Dec 2026 22:02:43 +0000</pubDate>
+<description>Il tecnico piacentino resta in attesa dei risultati degli esami medici per valutare il suo recupero. Potrebbe tornare in panchina il 1° gennaio nella sfida contro l’Al-Nassr Antonio Prisco</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/TFMZTRTMYJJSHOPHH4IGFO5Z2I.jpg?smart=true&amp;auth=f119a3206b0c1e887268aaa2fc72873011b1b368317fc0797cc3f710d4ce662d&amp;width=800&amp;height=533" medium="image" />
+</item>
+<item>
+<title>Addio a Ernesto Colnago, il maestro della bicicletta</title>
+<link>https://www.ilgiornale.it/news/ciclismo/addio-a-ernesto-colnago-il-maestro-della-bicicletta/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/ciclismo/addio-a-ernesto-colnago-il-maestro-della-bicicletta/</guid>
+<pubDate>Sat, 26 Dec 2026 21:25:43 +0000</pubDate>
+<description>È morto nella notte di Santo Stefano, dopo una breve malattia. Aveva 94 anni. Ha contribuito a rivoluzionare il mondo della bicicletta, portando il proprio nome ai vertici dell’industria internazionale Redazione web</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/RP5LT6Q5CBM3FM7KBJ2U2J2ET4.jpg?smart=true&amp;auth=72e1906b522f20964d886a3c7a2643fc2f968d68948ee7b7565f2371b1ee0b39&amp;width=800&amp;height=450" medium="image" />
+</item>
 <item>
 <title>Risse tra migranti a coltellate davanti ai fedeli diretti alla messa. Il Natale da incubo di Ceuta</title>
 <link>https://www.ilgiornale.it/news/cronaca-internazionale/risse-tra-migranti-a-coltellate-davanti-ai-fedeli-diretti-alla-messa-il-natale-da-incubo-di-ceuta/</link>
@@ -776,22 +792,6 @@
 <pubDate>Thu, 24 Dec 2026 11:15:00 +0000</pubDate>
 <description>Il rettore dell’ateneo minaccia “il Giornale” per l’inchiesta sui bilanci dell’università: “Siete di estrema destra”. Il docente Arcangeli: “Clima irrespirabile, faccia un passo indietro” Giulia Sorrentino</description>
 <media:content url="https://www.ilgiornale.it/resizer/v2/AESEC2II2FO3POEBDGTV6VCRCQ.jpg?focal=910%2C580&amp;auth=3de744dd4ae325cb2f6d0ea7c4ad3639288faf2b25414d12004a8a7022dffb44&amp;width=800&amp;height=290" medium="image" />
-</item>
-<item>
-<title>Gerusalemme fra luci e ombre</title>
-<link>https://www.ilgiornale.it/news/politica-estera/gerusalemme-fra-luci-e-ombre/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/politica-estera/gerusalemme-fra-luci-e-ombre/</guid>
-<pubDate>Thu, 24 Dec 2026 11:15:00 +0000</pubDate>
-<description>Trump per ora torna moderato: niente azzardi contro l’Iran Il governo Eisenkot dovrà gestire il rapporto con Donald senza mostrarsi troppo debole con Hamas Fiamma Nirenstein</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/UFAS7ZU3PRFD7O476E3XIOFSYM.jpg?focal=1969%2C249&amp;auth=49d1e8b7df0132cc771343c5ec81fb000a9a19ca7cc3687f4b245f7a34d56ac5&amp;width=800&amp;height=600" medium="image" />
-</item>
-<item>
-<title>Il tesoro degli oligarchi russi costa all’Italia 142 milioni</title>
-<link>https://www.ilgiornale.it/news/politica-internazionale/il-tesoro-degli-oligarchi-russi-costa-allitalia-142-milioni/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/politica-internazionale/il-tesoro-degli-oligarchi-russi-costa-allitalia-142-milioni/</guid>
-<pubDate>Thu, 24 Dec 2026 11:10:00 +0000</pubDate>
-<description>Le inchieste del giornale Il tesoro degli oligarchi russi costa all’Italia 142 milioni La custodia di yacht e ville costa allo Stato 142 milioni di euro, ora i miliardari che escono dalla black list possono tornarne proprietari Lirio Abbate</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/GY7HBGDXPJENNPVNAQ3OLROWL4.jpg?focal=1557%2C483&amp;auth=26a3e77bb4785a541bf8a08ba8b7b92179038eb121ab4bb2c62883013a98f21b&amp;width=800&amp;height=450" medium="image" />
 </item>
 </channel>
 </rss>
