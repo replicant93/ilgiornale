@@ -5,7 +5,7 @@
 <link>https://www.ilgiornale.it/</link>
 <description>Feed RSS personale delle ultime notizie pubblicate da il Giornale</description>
 <language>it-IT</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:50:52 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:30:04 +0000</lastBuildDate>
 <atom:link href="https://replicant93.github.io/ilgiornale/feed.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>Il discorso dalla Galleria dei Busti, tra le bandiere istituzionali e Annibale</title>
@@ -296,6 +296,22 @@
 <media:content url="https://www.ilgiornale.it/resizer/v2/2FTMMOKG5NB3ZC3CRQCJDTTHCE.jpg?smart=true&amp;auth=6647d30397a500a32c186c976b7dafe840181472391d0294e5957e1b741a4f7a&amp;width=800&amp;height=600" medium="image" />
 </item>
 <item>
+<title>Casalino fa Mister L’Avana</title>
+<link>https://www.ilgiornale.it/news/giu-la-maschera/casalino-fa-mister-lavana/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/giu-la-maschera/casalino-fa-mister-lavana/</guid>
+<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+<description>Giù la maschera Casalino fa Mister L’Avana Luigi Mascheroni</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/GISU3HBHDVMRXHMIIPNIROR3AE.jpg?focal=794%2C276&amp;auth=49e0ec313b4fcaff2be3315f12a13f8774f528aabcb46c750950d962700d45aa&amp;width=800&amp;height=533" medium="image" />
+</item>
+<item>
+<title>L’alleanza di Elly &amp; co? Opera da commediografo</title>
+<link>https://www.ilgiornale.it/news/stanza-di-feltri/lalleanza-di-elly-co-opera-da-commediografo/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/stanza-di-feltri/lalleanza-di-elly-co-opera-da-commediografo/</guid>
+<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+<description>La stanza di Feltri L’alleanza di Elly &amp; co? Opera da commediografo Vittorio Feltri</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/APA64O5JCVHAXHHANJRPCCXEDA.jpg?focal=1205%2C619&amp;auth=4eeabc4e259b5a5062d0a0111bf84af807ad0bb2b755176b0297e097b75d43ff&amp;width=800&amp;height=533" medium="image" />
+</item>
+<item>
 <title>Sgombero di un rave a Bologna: la polizia usa le ruspe, l’elicottero e l’idrante. Scontri con gli occupanti</title>
 <link>https://www.ilgiornale.it/news/nazionale/sgombero-di-un-rave-a-bologna-la-polizia-usa-le-ruspe-lelicottero-e-lidrante-scontri-con-gli-occupanti/</link>
 <guid isPermaLink="true">https://www.ilgiornale.it/news/nazionale/sgombero-di-un-rave-a-bologna-la-polizia-usa-le-ruspe-lelicottero-e-lidrante-scontri-con-gli-occupanti/</guid>
@@ -312,12 +328,27 @@
 <media:content url="https://www.ilgiornale.it/resizer/v2/FER5AA3XH5PTHGFCEWIZE7TWAU.jpg?smart=true&amp;auth=b70503354272b9511e018735d24c0aeb8660bf80f6cd14e9d6fdd06682d8c94d&amp;width=800&amp;height=600" medium="image" />
 </item>
 <item>
+<title>Robot umanoidi, il 60% delle persone li vorrebbe in casa: lo studio Bosch</title>
+<link>https://www.ilgiornale.it/news/nuove-frontiere/robot-umanoidi-il-60-delle-persone-li-vorrebbe-in-casa-lo-studio-bosch/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/nuove-frontiere/robot-umanoidi-il-60-delle-persone-li-vorrebbe-in-casa-lo-studio-bosch/</guid>
+<pubDate>Thu, 31 Dec 2026 10:19:47 +0000</pubDate>
+<description>Valentina Menassi</description>
+<media:content url="https://www.ilgiornale.it/resizer/v2/CZN5VMFRIVD6JIPPX64ZZ3EHYM.png?smart=true&amp;auth=f47f65238a59eaddfe045cdf75acc812a5ba394b6ba427c4a54a14ff09501313&amp;width=800&amp;height=450" medium="image" />
+</item>
+<item>
 <title>Tentano di dargli fuoco con un lancio di benzina, agente ricoverato in gravi condizioni. Il sindacato Fsp: “Non possiamo aspettare il prossimo morto in divisa”</title>
 <link>https://www.ilgiornale.it/news/cronaca-nera/tentano-di-dargli-fuoco-con-un-lancio-di-benzina-agente-ricoverato-in-gravi-condizioni-il-sindacato-fsp-non-possiamo-aspettare-il-prossimo-morto-in-divisa/</link>
 <guid isPermaLink="true">https://www.ilgiornale.it/news/cronaca-nera/tentano-di-dargli-fuoco-con-un-lancio-di-benzina-agente-ricoverato-in-gravi-condizioni-il-sindacato-fsp-non-possiamo-aspettare-il-prossimo-morto-in-divisa/</guid>
 <pubDate>Thu, 31 Dec 2026 10:12:48 +0000</pubDate>
 <description>È accaduto a Catania durante un controllo domiciliare. Il poliziotto attualmente è in rianimazione. Le stime: “Oltre 650 feriti in un anno: un bollettino di guerra in tempo di pace” Francesca Galici</description>
 <media:content url="https://www.ilgiornale.it/resizer/v2/SDL4UVC5LZKYTB5KC6XD2MD4WY.jpg?smart=true&amp;auth=e4b92010b06646ed8679f2c0f83afaba399543f118a2a68df2fd568aa4c05169&amp;width=800&amp;height=290" medium="image" />
+</item>
+<item>
+<title>Il sollievo di non guardarsi le spalle</title>
+<link>https://www.ilgiornale.it/news/cronaca-locale/il-sollievo-di-non-guardarsi-le-spalle/</link>
+<guid isPermaLink="true">https://www.ilgiornale.it/news/cronaca-locale/il-sollievo-di-non-guardarsi-le-spalle/</guid>
+<pubDate>Thu, 31 Dec 2026 10:03:54 +0000</pubDate>
+<description>commento Cronaca locale Il sollievo di non guardarsi le spalle Antonio Ruzzo</description>
 </item>
 <item>
 <title>Addio al vecchio anno: i riti, i divieti e i gesti dal mondo per iniziare al meglio il 2027</title>
@@ -767,37 +798,6 @@
 <pubDate>Wed, 30 Dec 2026 11:10:00 +0000</pubDate>
 <description>La missione di Almirante era “non rinnegare, non restaurare”. Il “progetto Meloni” ridefinisce i confini di quella storia e nel viaggio vede un’Europa orgogliosa delle proprie libertà Vittorio Macioce</description>
 <media:content url="https://www.ilgiornale.it/resizer/v2/6T6ADV6ZXNANTOKZWP6ZEIESEA.jpg?focal=1669%2C1027&amp;auth=82b231029ef7de675b04cc6f607e6c60dc6329831e65f2b4888271198da985f8&amp;width=800&amp;height=290" medium="image" />
-</item>
-<item>
-<title>La pietra tombale su questo Pd</title>
-<link>https://www.ilgiornale.it/news/interni/la-pietra-tombale-su-questo-pd/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/interni/la-pietra-tombale-su-questo-pd/</guid>
-<pubDate>Wed, 30 Dec 2026 11:10:00 +0000</pubDate>
-<description>commento Interni La pietra tombale su questo Pd Francesca Albergotti</description>
-</item>
-<item>
-<title>Si metta fine a un’utopia morente - Il reportage</title>
-<link>https://www.ilgiornale.it/news/politica-estera/trump-mette-fine-allutopia-morente/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/politica-estera/trump-mette-fine-allutopia-morente/</guid>
-<pubDate>Wed, 30 Dec 2026 11:05:00 +0000</pubDate>
-<description>DIRETTA Cuba, Trump avverte: “Colloqui positivi con L’Avana, ma se necessario colpiremo di nuovo”. E Rubio prosegue i negoziati Si metta fine a un’utopia morente - Il reportage Il presidente Usa rivendica il raid e ipotizza forniture di armi dall’Iran. Non sono esclusi nuovi attacchi per il momento Redazione web Il silenzio di Vance e il plauso di Rubio: così i due uomini di Trump reagiscono all’attacco Usa contro Cuba</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/ZH3SA5J56FGVTGNQYZOOTLGCII.jpg?smart=true&amp;auth=1e702cd63de00101c61dc1ee03c00287427138ad74323930a678a08231a08f4c&amp;width=800&amp;height=290" medium="image" />
-</item>
-<item>
-<title>La Gardaland dei comunisti</title>
-<link>https://www.ilgiornale.it/news/politica-internazionale/la-gardaland-dei-comunisti/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/politica-internazionale/la-gardaland-dei-comunisti/</guid>
-<pubDate>Wed, 30 Dec 2026 11:05:00 +0000</pubDate>
-<description>Francesco Maria Del Vigo</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/EKAYLEUYTRCZBEYQJZMMTDOKWM.jpeg?focal=293%2C383&amp;auth=7be457b36faf79de0074528880dcb9d90c9922fead9d078f7ab10aba839a6888&amp;width=800&amp;height=450" medium="image" />
-</item>
-<item>
-<title>Lavitola era il vero capo di Report. Ecco le chat per guidare Ranucci</title>
-<link>https://www.ilgiornale.it/news/magistratura/il-burattinaio-di-report/</link>
-<guid isPermaLink="true">https://www.ilgiornale.it/news/magistratura/il-burattinaio-di-report/</guid>
-<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-<description>Ora vogliamo la verità Sigfrido cercava insistentemente il faccendiere per pianificare i contenuti delle inchieste televisive. “Hai novità per la puntata?”. Al centro Berlusconi, Letta e Lega. La massaggiatrice a Valter: “Devi smascherarlo” Giulia Sorrentino , Pasquale Napolitano Una nuova grana: Valter indagato anche per il Cefalù e gli affari in Africa</description>
-<media:content url="https://www.ilgiornale.it/resizer/v2/I5OEEF5EX5DZZFJFYIL3KLG2LA.jpg?smart=true&amp;auth=20f2ad2fba153e89b128a075cb0695cf62bc4944852fc81979ab6b1a289269c5&amp;width=800&amp;height=290" medium="image" />
 </item>
 </channel>
 </rss>
